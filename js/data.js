@@ -8,5 +8,5 @@ const items = [
       {id: 7, title: "Chicken Caesar Wedge Salad", category: "Meals", price: 20},
       {id: 8, title: "Double BLT Sandwich", category: "Meals", price: 22},
       {id: 9, title: "Grilled Tofu Rice Bowl", category: "Meals", price: 18},
-
+];
 
