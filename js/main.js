@@ -45,4 +45,3 @@ themeBtn.addEventListener("click",()=>{
     themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
     themeBtn.setAttribute("aria-pressed", goDark);
 });
-    
