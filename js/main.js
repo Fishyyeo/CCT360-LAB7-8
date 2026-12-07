@@ -25,10 +25,24 @@ pageTitle.textContent = "Cattoro Cafe";
 const buttons = document.querySelectorAll(".filter-btn");
 console.log('Filter buttons:${buttons.length}');
 
+
 const note = document.querySelector("#note");
 const noteBtn = document.querySelector("#noteBtn");
-noteBtn.addEventListener("click",()={
-    const isHidden = note.classList.toggle(d-none");
+
+noteBtn.addEventListener("click",()=>{
+    const isHidden = note.classList.toggle("d-none");
         noteBtn.textContent = isHidden ? "Show note" : "Hide note";
         noteBtn.setAttribute("aria-expanded", !isHidden);
 });
+
+
+const themeBtn = document.querySelector("#themeBtn");
+
+themeBtn.addEventListener("click",()=>{
+    const root = document.documentElement;
+    const goDark = root.getAttribute("data-bs-theme") !== "dark";
+    root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
+    themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
+    themeBtn.setAttribute("aria-pressed", goDark);
+});
+    
